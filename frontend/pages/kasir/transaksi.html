@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Transaksi - BuisJajan</title>
+  <link rel="stylesheet" href="../../css/main.css" />
+  <link rel="stylesheet" href="../../css/components/sidebar.css" />
+  <link rel="stylesheet" href="../../css/components/table.css" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-logo">🍱 BuisJajan</div>
+      <nav>
+        <a href="dashboard.html">📊 Dashboard</a>
+        <a href="transaksi.html" class="active"> Transaksi</a>
+        <a href="verifikasi-bayar.html"> Konfirmasi Pembayaran</a>
+        <a href="#" id="btn-logout">🚪 Logout</a>
+      </nav>
+    </aside>
+    <main class="content">
+      <h1>Catat Transaksi</h1>
+
+      <!-- Form catat transaksi walk-in -->
+      <div class="card" style="max-width:480px; margin-bottom:32px;">
+        <h3>Transaksi Baru (Walk-in)</h3>
+        <div class="form-group">
+          <label>Pilih Produk</label>
+          <select id="pilih-produk">
+            <option value="">-- Pilih Produk --</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Jumlah</label>
+          <input type="number" id="jumlah-produk" value="1" min="1" />
+        </div>
+        <div class="form-group">
+          <label>Total</label>
+          <input type="text" id="total-harga" readonly placeholder="Rp 0" />
+        </div>
+        <button class="btn" id="btn-catat-trx">Simpan Transaksi</button>
+      </div>
+
+      <h2>Riwayat Transaksi</h2>
+      <table class="table">
+        <thead>
+          <tr><th>No</th><th>Produk</th><th>Jumlah</th><th>Total</th><th>Waktu</th></tr>
+        </thead>
+        <tbody id="tbody-transaksi">
+          <tr><td colspan="5" style="text-align:center;">Memuat data...</td></tr>
+        </tbody>
+      </table>
+    </main>
+  </div>
+  <script src="../../js/main.js"></script>
+</body>
+</html>

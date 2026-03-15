@@ -1,0 +1,26 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 14px 28px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.navbar-brand { font-size: 20px; font-weight: 700; color: #e67e22; }
+.navbar-links  { display: flex; gap: 20px; align-items: center; }
+.navbar-links a {
+  font-size: 14px;
+  font-weight: 500;
+  color: #555;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: all 0.2s;
+}
+.navbar-links a:hover,
+.navbar-links a.active {
+  color: #e67e22;
+  background: #fff3e6;
+}

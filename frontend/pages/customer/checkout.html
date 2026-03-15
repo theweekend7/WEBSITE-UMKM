@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Checkout - BuisJajan</title>
+  <link rel="stylesheet" href="../../css/main.css" />
+  <link rel="stylesheet" href="../../css/components/navbar.css" />
+  <link rel="stylesheet" href="../../css/components/cart.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-brand">🍱 BuisJajan</div>
+    <div class="navbar-links">
+      <a href="home.html">Home</a>
+      <a href="katalog.html">Katalog</a>
+      <a href="keranjang.html">🛒</a>
+      <a href="riwayat-order.html">Riwayat</a>
+      <a href="#" id="btn-logout">Logout</a>
+    </div>
+  </nav>
+  <main class="content">
+    <h1>Checkout</h1>
+    <div class="checkout-layout">
+
+      <!-- Ringkasan order -->
+      <div class="checkout-left">
+        <div class="card">
+          <h3>Ringkasan Order</h3>
+          <div id="ringkasan-order">Memuat...</div>
+          <hr />
+          <div class="cart-total">
+            <span>Total Bayar:</span>
+            <strong id="total-checkout">Rp 0</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Form pembayaran -->
+      <div class="checkout-right">
+        <div class="card">
+          <h3>Informasi Pembayaran</h3>
+          <div class="info-rekening">
+            <p>Transfer ke rekening berikut:</p>
+            <div class="rekening-box">
+              <p>🏦 <strong>BCA</strong> - 1234567890</p>
+              <p>a.n. <strong>BuisJajan</strong></p>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Metode Pembayaran</label>
+            <select id="metode-bayar">
+              <option value="transfer_bank">Transfer Bank</option>
+              <option value="e_wallet">E-Wallet</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Nama Pengirim</label>
+            <input type="text" id="nama-pengirim" placeholder="Sesuai nama rekening" />
+          </div>
+          <div class="form-group">
+            <label>Upload Bukti Transfer</label>
+            <input type="file" id="bukti-transfer" accept="image/*" />
+            <img id="preview-bukti" src="" alt="" style="display:none; width:100%; margin-top:8px; border-radius:8px;" />
+          </div>
+          <div class="form-group">
+            <label>Catatan (opsional)</label>
+            <textarea id="catatan" rows="3" placeholder="Catatan untuk penjual..."></textarea>
+          </div>
+          <button class="btn" id="btn-submit-checkout">Konfirmasi Pembayaran</button>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="../../js/main.js"></script>
+  <script src="../../js/components/cart.js"></script>
+  <script src="../../js/components/payment.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Keranjang - BuisJajan</title>
+  <link rel="stylesheet" href="../../css/main.css" />
+  <link rel="stylesheet" href="../../css/components/navbar.css" />
+  <link rel="stylesheet" href="../../css/components/cart.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-brand">🍱 BuisJajan</div>
+    <div class="navbar-links">
+      <a href="home.html">Home</a>
+      <a href="katalog.html">Katalog</a>
+      <a href="keranjang.html" class="active">🛒 <span id="cart-count">0</span></a>
+      <a href="riwayat-order.html">Riwayat</a>
+      <a href="#" id="btn-logout">Logout</a>
+    </div>
+  </nav>
+  <main class="content">
+    <h1>Keranjang Belanja</h1>
+
+    <div id="keranjang-kosong" style="display:none; text-align:center; padding:60px;">
+      <p style="font-size:48px;">🛒</p>
+      <p>Keranjang kamu kosong.</p>
+      <a href="katalog.html" class="btn" style="margin-top:12px;">Belanja Sekarang</a>
+    </div>
+
+    <div id="keranjang-isi">
+      <table class="table" id="tabel-keranjang">
+        <thead>
+          <tr><th>Produk</th><th>Harga</th><th>Jumlah</th><th>Subtotal</th><th></th></tr>
+        </thead>
+        <tbody id="tbody-keranjang">
+          <tr><td colspan="5" style="text-align:center;">Memuat...</td></tr>
+        </tbody>
+      </table>
+
+      <div class="cart-summary">
+        <div class="cart-total">
+          <span>Total:</span>
+          <strong id="grand-total">Rp 0</strong>
+        </div>
+        <a href="checkout.html" class="btn" id="btn-checkout">Lanjut Checkout →</a>
+      </div>
+    </div>
+  </main>
+  <script src="../../js/main.js"></script>
+  <script src="../../js/components/cart.js"></script>
+</body>
+</html>

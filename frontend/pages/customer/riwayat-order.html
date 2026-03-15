@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Riwayat Order - BuisJajan</title>
+  <link rel="stylesheet" href="../../css/main.css" />
+  <link rel="stylesheet" href="../../css/components/navbar.css" />
+  <link rel="stylesheet" href="../../css/components/table.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-brand">🍱 BuisJajan</div>
+    <div class="navbar-links">
+      <a href="home.html">Home</a>
+      <a href="katalog.html">Katalog</a>
+      <a href="keranjang.html">🛒 <span id="cart-count">0</span></a>
+      <a href="riwayat-order.html" class="active">Riwayat</a>
+      <a href="#" id="btn-logout">Logout</a>
+    </div>
+  </nav>
+  <main class="content">
+    <h1>Riwayat Order</h1>
+    <table class="table">
+      <thead>
+        <tr>
+          <th>Kode Order</th>
+          <th>Total</th>
+          <th>Status Order</th>
+          <th>Status Bayar</th>
+          <th>Tanggal</th>
+          <th>Detail</th>
+        </tr>
+      </thead>
+      <tbody id="tbody-riwayat">
+        <tr><td colspan="6" style="text-align:center;">Memuat data...</td></tr>
+      </tbody>
+    </table>
+
+    <!-- Modal detail order -->
+    <div id="modal-detail" class="modal" style="display:none;">
+      <div class="modal-box">
+        <h3>Detail Order</h3>
+        <p id="detail-kode"></p>
+        <table class="table" style="margin-top:12px;">
+          <thead><tr><th>Produk</th><th>Jumlah</th><th>Subtotal</th></tr></thead>
+          <tbody id="tbody-detail-item"></tbody>
+        </table>
+        <div class="modal-actions">
+          <button class="btn btn-outline" onclick="document.getElementById('modal-detail').style.display='none'">Tutup</button>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="../../js/main.js"></script>
+</body>
+</html>

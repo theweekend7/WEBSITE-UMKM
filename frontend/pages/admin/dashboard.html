@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard Admin - BuisJajan</title>
+  <link rel="stylesheet" href="../../css/main.css" />
+  <link rel="stylesheet" href="../../css/components/sidebar.css" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-logo">🍱 BuisJajan</div>
+      <nav>
+        <a href="dashboard.html" class="active">📊 Dashboard</a>
+        <a href="kelola-user.html">👥 Kelola User</a>
+        <a href="kelola-produk.html">🍱 Kelola Produk</a>
+        <a href="#" id="btn-logout">🚪 Logout</a>
+      </nav>
+    </aside>
+    <main class="content">
+      <h1>Dashboard Admin</h1>
+      <div class="card-grid">
+        <div class="card stat-card">
+          <span class="stat-icon">👥</span>
+          <div>
+            <h3>Total User</h3>
+            <p id="total-user">-</p>
+          </div>
+        </div>
+        <div class="card stat-card">
+          <span class="stat-icon">🍱</span>
+          <div>
+            <h3>Total Produk</h3>
+            <p id="total-produk">-</p>
+          </div>
+        </div>
+        <div class="card stat-card">
+          <span class="stat-icon">🛒</span>
+          <div>
+            <h3>Total Order</h3>
+            <p id="total-order">-</p>
+          </div>
+        </div>
+        <div class="card stat-card">
+          <span class="stat-icon">💰</span>
+          <div>
+            <h3>Total Transaksi</h3>
+            <p id="total-transaksi">-</p>
+          </div>
+        </div>
+      </div>
+
+      <h2 style="margin-top:32px;">Order Terbaru</h2>
+      <table class="table" id="tabel-order">
+        <thead>
+          <tr>
+            <th>Kode Order</th>
+            <th>Customer</th>
+            <th>Total</th>
+            <th>Status Order</th>
+            <th>Status Bayar</th>
+          </tr>
+        </thead>
+        <tbody id="tbody-order">
+          <tr><td colspan="5" style="text-align:center;">Memuat data...</td></tr>
+        </tbody>
+      </table>
+    </main>
+  </div>
+  <script src="../../js/main.js"></script>
+</body>
+</html>

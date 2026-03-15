@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Verifikasi Pembayaran - BuisJajan</title>
+  <link rel="stylesheet" href="../../css/main.css" />
+  <link rel="stylesheet" href="../../css/components/sidebar.css" />
+  <link rel="stylesheet" href="../../css/components/table.css" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-logo">🍱 BuisJajan</div>
+      <nav>
+        <a href="dashboard.html">📊 Dashboard</a>
+        <a href="transaksi.html"> Transaksi</a>
+        <a href="verifikasi-bayar.html" class="active"> Konfirmasi Pembayaran</a>
+        <a href="#" id="btn-logout">🚪 Logout</a>
+      </nav>
+    </aside>
+    <main class="content">
+      <h1>Verifikasi Pembayaran</h1>
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Kode Order</th>
+            <th>Customer</th>
+            <th>Total</th>
+            <th>Metode</th>
+            <th>Bank/Ewallet</th>
+            <th>Bukti</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="tbody-verifikasi">
+          <tr><td colspan="7" style="text-align:center;">Memuat data...</td></tr>
+        </tbody>
+      </table>
+
+      <!-- Modal Lihat Bukti -->
+      <div id="modal-bukti" class="modal" style="display:none;">
+        <div class="modal-box">
+          <h3>Bukti Transfer</h3>
+          <img id="img-bukti" src="" alt="Bukti Transfer" style="width:100%; border-radius:8px;" />
+          <div style="margin-top:8px; font-size:14px;">
+            <p><strong>Nama Pengirim:</strong> <span id="nama-pengirim">-</span></p>
+            <p><strong>Jumlah Bayar:</strong> <span id="jumlah-bayar">-</span></p>
+          </div>
+          <div class="modal-actions">
+            <button class="btn btn-outline" onclick="tutupModal()">Tutup</button>
+            <button class="btn btn-danger" id="btn-tolak">Tolak</button>
+            <button class="btn" id="btn-verif">Verifikasi ✓</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="../../js/main.js"></script>
+  <script src="../../js/components/payment.js"></script>
+</body>
+</html>

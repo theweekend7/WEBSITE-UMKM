@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Katalog - BuisJajan</title>
+  <link rel="stylesheet" href="../../css/main.css" />
+  <link rel="stylesheet" href="../../css/components/navbar.css" />
+  <link rel="stylesheet" href="../../css/components/card.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-brand">🍱 BuisJajan</div>
+    <div class="navbar-links">
+      <a href="home.html">Home</a>
+      <a href="katalog.html" class="active">Katalog</a>
+      <a href="keranjang.html">🛒 <span id="cart-count">0</span></a>
+      <a href="riwayat-order.html">Riwayat</a>
+      <a href="#" id="btn-logout">Logout</a>
+    </div>
+  </nav>
+  <main class="content">
+    <h1>Katalog Produk</h1>
+    <div class="card-grid" id="produk-grid">
+      <!-- Diisi via JS -->
+    </div>
+  </main>
+
+  <!-- Toast notifikasi -->
+  <div id="toast" class="toast" style="display:none;">Ditambahkan ke keranjang!</div>
+
+  <script src="../../js/main.js"></script>
+  <script src="../../js/components/cart.js"></script>
+</body>
+</html>
